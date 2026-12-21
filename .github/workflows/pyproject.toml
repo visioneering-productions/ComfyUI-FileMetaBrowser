@@ -1,0 +1,17 @@
+[project]
+name = "filemetabrowser"
+description = "File browser and metadata panel for ComfyUI: preview workflows, images, video and 3D models, compare renders side by side, and open the original saved workflow behind any render."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/visioneering-productions/ComfyUI-FileMetaBrowser"
+"Bug Tracker" = "https://github.com/visioneering-productions/ComfyUI-FileMetaBrowser/issues"
+
+[tool.comfy]
+PublisherId = "visioneering-productions"
+DisplayName = "FileMetaBrowser"
+Icon = ""
